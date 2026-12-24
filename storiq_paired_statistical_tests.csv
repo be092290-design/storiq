@@ -1,0 +1,19 @@
+Metric,Comparison,Paired Runs,T-Statistic,P-Value,Significant (p < 0.05)
+Average Waiting Time,FIFO / Oldest First vs No Migration,30,-9.759279554930746,1.1437875667393658e-10,True
+Average Waiting Time,Intelligent Priority vs No Migration,30,-10.109718124039684,5.1495068773562816e-11,True
+Average Service Time,FIFO / Oldest First vs No Migration,30,-23.116386400761794,3.1333475375571753e-20,True
+Average Service Time,Intelligent Priority vs No Migration,30,-23.578793710583984,1.8145043977958206e-20,True
+Average Retrieval Time,FIFO / Oldest First vs No Migration,30,-58.62272011839074,1.1133859903956827e-31,True
+Average Retrieval Time,Intelligent Priority vs No Migration,30,-52.8125509577251,2.2353995638439397e-30,True
+System Utilization (%),FIFO / Oldest First vs No Migration,30,-10.154272392956837,4.657946738687372e-11,True
+System Utilization (%),Intelligent Priority vs No Migration,30,-9.854665897537135,9.19021785470524e-11,True
+Rejected Uploads,FIFO / Oldest First vs No Migration,30,15.952996244341517,6.786435105246052e-16,True
+Rejected Uploads,Intelligent Priority vs No Migration,30,15.952996244341517,6.786435105246052e-16,True
+Number of Migrations,FIFO / Oldest First vs No Migration,30,-25.214810303745022,2.8308976700723076e-21,True
+Number of Migrations,Intelligent Priority vs No Migration,30,-23.651130285344163,1.6673413897016195e-20,True
+Primary Used (GB),FIFO / Oldest First vs No Migration,30,19.28142066938418,4.415319882450783e-18,True
+Primary Used (GB),Intelligent Priority vs No Migration,30,20.770752744303824,5.877139683021073e-19,True
+Secondary Used (GB),FIFO / Oldest First vs No Migration,30,-23.21349093791563,2.7914740847571105e-20,True
+Secondary Used (GB),Intelligent Priority vs No Migration,30,-23.56466959446099,1.8447704484075667e-20,True
+Maximum Queue Length,FIFO / Oldest First vs No Migration,30,-7.418058726471663,3.568288267442122e-08,True
+Maximum Queue Length,Intelligent Priority vs No Migration,30,-6.115123616257097,1.1619798905931617e-06,True
