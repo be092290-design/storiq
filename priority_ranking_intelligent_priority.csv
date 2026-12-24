@@ -1,0 +1,435 @@
+priority_rank,file_id,file_size_gb,importance,access_count,last_access_time,decision,decision_time,strategy
+1,F15,4.99,1,5,0.5132403825094862,Selected for migration,18.5829824958193,Intelligent Priority
+2,F07,3.68,1,10,2.906303416310601,Not selected - a higher-priority file was selected,18.5829824958193,Intelligent Priority
+3,F13,3.49,1,16,1.091491595175844,Not selected - a higher-priority file was selected,18.5829824958193,Intelligent Priority
+4,F09,4.3,1,18,17.202469387428213,Not selected - a higher-priority file was selected,18.5829824958193,Intelligent Priority
+5,U003,2.5,2,0,12.521673045739444,Not selected - a higher-priority file was selected,18.5829824958193,Intelligent Priority
+6,F11,5.91,2,2,2.448977864476893,Not selected - a higher-priority file was selected,18.5829824958193,Intelligent Priority
+7,F04,5.88,2,9,2.2839914909874497,Not selected - a higher-priority file was selected,18.5829824958193,Intelligent Priority
+8,F12,5.82,2,19,12.700577228186049,Not selected - a higher-priority file was selected,18.5829824958193,Intelligent Priority
+9,U004,2.97,3,0,13.873674099843608,Not selected - a higher-priority file was selected,18.5829824958193,Intelligent Priority
+10,U007,6.06,4,0,16.546936953295777,Not selected - a higher-priority file was selected,18.5829824958193,Intelligent Priority
+11,F01,4.54,4,1,5.3161364271438645,Not selected - a higher-priority file was selected,18.5829824958193,Intelligent Priority
+12,F14,5.33,4,6,16.847972286920715,Not selected - a higher-priority file was selected,18.5829824958193,Intelligent Priority
+13,F05,3.22,4,6,18.26430263077399,Not selected - a higher-priority file was selected,18.5829824958193,Intelligent Priority
+14,F10,4.66,4,11,0.2358432336270627,Not selected - a higher-priority file was selected,18.5829824958193,Intelligent Priority
+15,F02,6.41,4,16,11.551511778434616,Not selected - a higher-priority file was selected,18.5829824958193,Intelligent Priority
+16,F03,4.58,5,3,0.38003425498680854,Protected - importance is 5,18.5829824958193,Intelligent Priority
+17,F08,5.39,5,7,0.9192717979691918,Protected - importance is 5,18.5829824958193,Intelligent Priority
+18,F06,4.24,5,9,5.8869941729509545,Protected - importance is 5,18.5829824958193,Intelligent Priority
+1,F07,3.68,1,10,2.906303416310601,Selected for migration,18.7077324958193,Intelligent Priority
+2,F13,3.49,1,16,1.091491595175844,Not selected - a higher-priority file was selected,18.7077324958193,Intelligent Priority
+3,F09,4.3,1,18,17.202469387428213,Not selected - a higher-priority file was selected,18.7077324958193,Intelligent Priority
+4,U003,2.5,2,0,12.521673045739444,Not selected - a higher-priority file was selected,18.7077324958193,Intelligent Priority
+5,F11,5.91,2,2,2.448977864476893,Not selected - a higher-priority file was selected,18.7077324958193,Intelligent Priority
+6,F04,5.88,2,9,2.2839914909874497,Not selected - a higher-priority file was selected,18.7077324958193,Intelligent Priority
+7,F12,5.82,2,19,12.700577228186049,Not selected - a higher-priority file was selected,18.7077324958193,Intelligent Priority
+8,U004,2.97,3,0,13.873674099843608,Not selected - a higher-priority file was selected,18.7077324958193,Intelligent Priority
+9,U007,6.06,4,0,16.546936953295777,Not selected - a higher-priority file was selected,18.7077324958193,Intelligent Priority
+10,F01,4.54,4,1,5.3161364271438645,Not selected - a higher-priority file was selected,18.7077324958193,Intelligent Priority
+11,F14,5.33,4,6,16.847972286920715,Not selected - a higher-priority file was selected,18.7077324958193,Intelligent Priority
+12,F05,3.22,4,6,18.26430263077399,Not selected - a higher-priority file was selected,18.7077324958193,Intelligent Priority
+13,F10,4.66,4,11,0.2358432336270627,Not selected - a higher-priority file was selected,18.7077324958193,Intelligent Priority
+14,F02,6.41,4,16,11.551511778434616,Not selected - a higher-priority file was selected,18.7077324958193,Intelligent Priority
+15,F03,4.58,5,3,0.38003425498680854,Protected - importance is 5,18.7077324958193,Intelligent Priority
+16,F08,5.39,5,7,0.9192717979691918,Protected - importance is 5,18.7077324958193,Intelligent Priority
+17,F06,4.24,5,9,5.8869941729509545,Protected - importance is 5,18.7077324958193,Intelligent Priority
+1,F13,3.49,1,16,1.091491595175844,Selected for migration,18.7997324958193,Intelligent Priority
+2,F09,4.3,1,18,17.202469387428213,Not selected - a higher-priority file was selected,18.7997324958193,Intelligent Priority
+3,U003,2.5,2,0,12.521673045739444,Not selected - a higher-priority file was selected,18.7997324958193,Intelligent Priority
+4,F11,5.91,2,2,2.448977864476893,Not selected - a higher-priority file was selected,18.7997324958193,Intelligent Priority
+5,F04,5.88,2,9,2.2839914909874497,Not selected - a higher-priority file was selected,18.7997324958193,Intelligent Priority
+6,F12,5.82,2,19,12.700577228186049,Not selected - a higher-priority file was selected,18.7997324958193,Intelligent Priority
+7,U004,2.97,3,0,13.873674099843608,Not selected - a higher-priority file was selected,18.7997324958193,Intelligent Priority
+8,U007,6.06,4,0,16.546936953295777,Not selected - a higher-priority file was selected,18.7997324958193,Intelligent Priority
+9,F01,4.54,4,1,5.3161364271438645,Not selected - a higher-priority file was selected,18.7997324958193,Intelligent Priority
+10,F14,5.33,4,6,16.847972286920715,Not selected - a higher-priority file was selected,18.7997324958193,Intelligent Priority
+11,F05,3.22,4,6,18.26430263077399,Not selected - a higher-priority file was selected,18.7997324958193,Intelligent Priority
+12,F10,4.66,4,11,0.2358432336270627,Not selected - a higher-priority file was selected,18.7997324958193,Intelligent Priority
+13,F02,6.41,4,16,11.551511778434616,Not selected - a higher-priority file was selected,18.7997324958193,Intelligent Priority
+14,F03,4.58,5,3,0.38003425498680854,Protected - importance is 5,18.7997324958193,Intelligent Priority
+15,F08,5.39,5,7,0.9192717979691918,Protected - importance is 5,18.7997324958193,Intelligent Priority
+16,F06,4.24,5,9,5.8869941729509545,Protected - importance is 5,18.7997324958193,Intelligent Priority
+1,F09,4.3,1,18,17.202469387428213,Selected for migration,18.8869824958193,Intelligent Priority
+2,U003,2.5,2,0,12.521673045739444,Not selected - a higher-priority file was selected,18.8869824958193,Intelligent Priority
+3,F11,5.91,2,2,2.448977864476893,Not selected - a higher-priority file was selected,18.8869824958193,Intelligent Priority
+4,F04,5.88,2,9,2.2839914909874497,Not selected - a higher-priority file was selected,18.8869824958193,Intelligent Priority
+5,F12,5.82,2,19,12.700577228186049,Not selected - a higher-priority file was selected,18.8869824958193,Intelligent Priority
+6,U004,2.97,3,0,13.873674099843608,Not selected - a higher-priority file was selected,18.8869824958193,Intelligent Priority
+7,U007,6.06,4,0,16.546936953295777,Not selected - a higher-priority file was selected,18.8869824958193,Intelligent Priority
+8,F01,4.54,4,1,5.3161364271438645,Not selected - a higher-priority file was selected,18.8869824958193,Intelligent Priority
+9,F14,5.33,4,6,16.847972286920715,Not selected - a higher-priority file was selected,18.8869824958193,Intelligent Priority
+10,F05,3.22,4,6,18.26430263077399,Not selected - a higher-priority file was selected,18.8869824958193,Intelligent Priority
+11,F10,4.66,4,11,0.2358432336270627,Not selected - a higher-priority file was selected,18.8869824958193,Intelligent Priority
+12,F02,6.41,4,16,11.551511778434616,Not selected - a higher-priority file was selected,18.8869824958193,Intelligent Priority
+13,F03,4.58,5,3,0.38003425498680854,Protected - importance is 5,18.8869824958193,Intelligent Priority
+14,F08,5.39,5,7,0.9192717979691918,Protected - importance is 5,18.8869824958193,Intelligent Priority
+15,F06,4.24,5,9,5.8869941729509545,Protected - importance is 5,18.8869824958193,Intelligent Priority
+1,U013,7.32,1,0,21.395645775515092,Selected for migration,24.673386566089565,Intelligent Priority
+2,F09,4.3,1,19,21.956311046373404,Not selected - a higher-priority file was selected,24.673386566089565,Intelligent Priority
+3,U003,2.5,2,0,12.521673045739444,Not selected - a higher-priority file was selected,24.673386566089565,Intelligent Priority
+4,U010,1.83,2,0,18.437232495819302,Not selected - a higher-priority file was selected,24.673386566089565,Intelligent Priority
+5,F11,5.91,2,2,2.448977864476893,Not selected - a higher-priority file was selected,24.673386566089565,Intelligent Priority
+6,F04,5.88,2,10,24.445636566089565,Not selected - a higher-priority file was selected,24.673386566089565,Intelligent Priority
+7,F12,5.82,2,19,12.700577228186049,Not selected - a higher-priority file was selected,24.673386566089565,Intelligent Priority
+8,U004,2.97,3,0,13.873674099843608,Not selected - a higher-priority file was selected,24.673386566089565,Intelligent Priority
+9,U014,2.24,3,0,21.520911772188747,Not selected - a higher-priority file was selected,24.673386566089565,Intelligent Priority
+10,U007,6.06,4,0,16.546936953295777,Not selected - a higher-priority file was selected,24.673386566089565,Intelligent Priority
+11,F01,4.54,4,1,5.3161364271438645,Not selected - a higher-priority file was selected,24.673386566089565,Intelligent Priority
+12,F05,3.22,4,6,18.26430263077399,Not selected - a higher-priority file was selected,24.673386566089565,Intelligent Priority
+13,F14,5.33,4,7,24.09567348370963,Not selected - a higher-priority file was selected,24.673386566089565,Intelligent Priority
+14,F10,4.66,4,12,24.345636566089564,Not selected - a higher-priority file was selected,24.673386566089565,Intelligent Priority
+15,F02,6.41,4,16,11.551511778434616,Not selected - a higher-priority file was selected,24.673386566089565,Intelligent Priority
+16,F03,4.58,5,3,0.38003425498680854,Protected - importance is 5,24.673386566089565,Intelligent Priority
+17,F08,5.39,5,7,0.9192717979691918,Protected - importance is 5,24.673386566089565,Intelligent Priority
+18,F06,4.24,5,10,22.356122922335192,Protected - importance is 5,24.673386566089565,Intelligent Priority
+1,F09,4.3,1,19,21.956311046373404,Selected for migration,24.856386566089565,Intelligent Priority
+2,U003,2.5,2,0,12.521673045739444,Not selected - a higher-priority file was selected,24.856386566089565,Intelligent Priority
+3,U010,1.83,2,0,18.437232495819302,Not selected - a higher-priority file was selected,24.856386566089565,Intelligent Priority
+4,F11,5.91,2,2,2.448977864476893,Not selected - a higher-priority file was selected,24.856386566089565,Intelligent Priority
+5,F04,5.88,2,10,24.445636566089565,Not selected - a higher-priority file was selected,24.856386566089565,Intelligent Priority
+6,F12,5.82,2,19,12.700577228186049,Not selected - a higher-priority file was selected,24.856386566089565,Intelligent Priority
+7,U004,2.97,3,0,13.873674099843608,Not selected - a higher-priority file was selected,24.856386566089565,Intelligent Priority
+8,U014,2.24,3,0,21.520911772188747,Not selected - a higher-priority file was selected,24.856386566089565,Intelligent Priority
+9,U007,6.06,4,0,16.546936953295777,Not selected - a higher-priority file was selected,24.856386566089565,Intelligent Priority
+10,F01,4.54,4,1,5.3161364271438645,Not selected - a higher-priority file was selected,24.856386566089565,Intelligent Priority
+11,F05,3.22,4,6,18.26430263077399,Not selected - a higher-priority file was selected,24.856386566089565,Intelligent Priority
+12,F14,5.33,4,7,24.09567348370963,Not selected - a higher-priority file was selected,24.856386566089565,Intelligent Priority
+13,F10,4.66,4,12,24.345636566089564,Not selected - a higher-priority file was selected,24.856386566089565,Intelligent Priority
+14,F02,6.41,4,16,11.551511778434616,Not selected - a higher-priority file was selected,24.856386566089565,Intelligent Priority
+15,F03,4.58,5,3,0.38003425498680854,Protected - importance is 5,24.856386566089565,Intelligent Priority
+16,F08,5.39,5,7,0.9192717979691918,Protected - importance is 5,24.856386566089565,Intelligent Priority
+17,F06,4.24,5,10,22.356122922335192,Protected - importance is 5,24.856386566089565,Intelligent Priority
+1,U003,2.5,2,0,12.521673045739444,Selected for migration,24.963886566089567,Intelligent Priority
+2,U010,1.83,2,0,18.437232495819302,Not selected - a higher-priority file was selected,24.963886566089567,Intelligent Priority
+3,F11,5.91,2,2,2.448977864476893,Not selected - a higher-priority file was selected,24.963886566089567,Intelligent Priority
+4,F04,5.88,2,10,24.445636566089565,Not selected - a higher-priority file was selected,24.963886566089567,Intelligent Priority
+5,F12,5.82,2,19,12.700577228186049,Not selected - a higher-priority file was selected,24.963886566089567,Intelligent Priority
+6,U004,2.97,3,0,13.873674099843608,Not selected - a higher-priority file was selected,24.963886566089567,Intelligent Priority
+7,U014,2.24,3,0,21.520911772188747,Not selected - a higher-priority file was selected,24.963886566089567,Intelligent Priority
+8,U007,6.06,4,0,16.546936953295777,Not selected - a higher-priority file was selected,24.963886566089567,Intelligent Priority
+9,F01,4.54,4,1,5.3161364271438645,Not selected - a higher-priority file was selected,24.963886566089567,Intelligent Priority
+10,F05,3.22,4,6,18.26430263077399,Not selected - a higher-priority file was selected,24.963886566089567,Intelligent Priority
+11,F14,5.33,4,7,24.09567348370963,Not selected - a higher-priority file was selected,24.963886566089567,Intelligent Priority
+12,F10,4.66,4,12,24.345636566089564,Not selected - a higher-priority file was selected,24.963886566089567,Intelligent Priority
+13,F02,6.41,4,16,11.551511778434616,Not selected - a higher-priority file was selected,24.963886566089567,Intelligent Priority
+14,F03,4.58,5,3,0.38003425498680854,Protected - importance is 5,24.963886566089567,Intelligent Priority
+15,F08,5.39,5,7,0.9192717979691918,Protected - importance is 5,24.963886566089567,Intelligent Priority
+16,F06,4.24,5,10,22.356122922335192,Protected - importance is 5,24.963886566089567,Intelligent Priority
+1,U010,1.83,2,0,18.437232495819302,Selected for migration,25.026386566089567,Intelligent Priority
+2,F11,5.91,2,2,2.448977864476893,Not selected - a higher-priority file was selected,25.026386566089567,Intelligent Priority
+3,F04,5.88,2,10,24.445636566089565,Not selected - a higher-priority file was selected,25.026386566089567,Intelligent Priority
+4,F12,5.82,2,19,12.700577228186049,Not selected - a higher-priority file was selected,25.026386566089567,Intelligent Priority
+5,U004,2.97,3,0,13.873674099843608,Not selected - a higher-priority file was selected,25.026386566089567,Intelligent Priority
+6,U014,2.24,3,0,21.520911772188747,Not selected - a higher-priority file was selected,25.026386566089567,Intelligent Priority
+7,U007,6.06,4,0,16.546936953295777,Not selected - a higher-priority file was selected,25.026386566089567,Intelligent Priority
+8,F01,4.54,4,1,5.3161364271438645,Not selected - a higher-priority file was selected,25.026386566089567,Intelligent Priority
+9,F05,3.22,4,6,18.26430263077399,Not selected - a higher-priority file was selected,25.026386566089567,Intelligent Priority
+10,F14,5.33,4,7,24.09567348370963,Not selected - a higher-priority file was selected,25.026386566089567,Intelligent Priority
+11,F10,4.66,4,12,24.345636566089564,Not selected - a higher-priority file was selected,25.026386566089567,Intelligent Priority
+12,F02,6.41,4,16,11.551511778434616,Not selected - a higher-priority file was selected,25.026386566089567,Intelligent Priority
+13,F03,4.58,5,3,0.38003425498680854,Protected - importance is 5,25.026386566089567,Intelligent Priority
+14,F08,5.39,5,7,0.9192717979691918,Protected - importance is 5,25.026386566089567,Intelligent Priority
+15,F06,4.24,5,10,22.356122922335192,Protected - importance is 5,25.026386566089567,Intelligent Priority
+1,F11,5.91,2,2,2.448977864476893,Selected for migration,25.07213656608957,Intelligent Priority
+2,F04,5.88,2,10,24.445636566089565,Not selected - a higher-priority file was selected,25.07213656608957,Intelligent Priority
+3,F12,5.82,2,19,12.700577228186049,Not selected - a higher-priority file was selected,25.07213656608957,Intelligent Priority
+4,U004,2.97,3,0,13.873674099843608,Not selected - a higher-priority file was selected,25.07213656608957,Intelligent Priority
+5,U014,2.24,3,0,21.520911772188747,Not selected - a higher-priority file was selected,25.07213656608957,Intelligent Priority
+6,U007,6.06,4,0,16.546936953295777,Not selected - a higher-priority file was selected,25.07213656608957,Intelligent Priority
+7,F01,4.54,4,1,5.3161364271438645,Not selected - a higher-priority file was selected,25.07213656608957,Intelligent Priority
+8,F05,3.22,4,6,18.26430263077399,Not selected - a higher-priority file was selected,25.07213656608957,Intelligent Priority
+9,F14,5.33,4,7,24.09567348370963,Not selected - a higher-priority file was selected,25.07213656608957,Intelligent Priority
+10,F10,4.66,4,12,24.345636566089564,Not selected - a higher-priority file was selected,25.07213656608957,Intelligent Priority
+11,F02,6.41,4,16,11.551511778434616,Not selected - a higher-priority file was selected,25.07213656608957,Intelligent Priority
+12,F03,4.58,5,3,0.38003425498680854,Protected - importance is 5,25.07213656608957,Intelligent Priority
+13,F08,5.39,5,7,0.9192717979691918,Protected - importance is 5,25.07213656608957,Intelligent Priority
+14,F06,4.24,5,10,22.356122922335192,Protected - importance is 5,25.07213656608957,Intelligent Priority
+1,F07,3.68,1,11,30.066235293794946,Selected for migration,32.37699381161716,Intelligent Priority
+2,U025,2.97,2,0,29.524835943548776,Not selected - a higher-priority file was selected,32.37699381161716,Intelligent Priority
+3,U020,4.38,2,1,29.453088628955403,Not selected - a higher-priority file was selected,32.37699381161716,Intelligent Priority
+4,F04,5.88,2,10,24.445636566089565,Not selected - a higher-priority file was selected,32.37699381161716,Intelligent Priority
+5,F12,5.82,2,19,12.700577228186049,Not selected - a higher-priority file was selected,32.37699381161716,Intelligent Priority
+6,U014,2.24,3,0,21.520911772188747,Not selected - a higher-priority file was selected,32.37699381161716,Intelligent Priority
+7,U018,5.11,3,0,22.821494028291138,Not selected - a higher-priority file was selected,32.37699381161716,Intelligent Priority
+8,U021,4.43,3,0,25.386046689904514,Not selected - a higher-priority file was selected,32.37699381161716,Intelligent Priority
+9,U004,2.97,3,1,32.0966109497569,Not selected - a higher-priority file was selected,32.37699381161716,Intelligent Priority
+10,U007,6.06,4,0,16.546936953295777,Not selected - a higher-priority file was selected,32.37699381161716,Intelligent Priority
+11,F01,4.54,4,2,30.38576303679705,Not selected - a higher-priority file was selected,32.37699381161716,Intelligent Priority
+12,F05,3.22,4,6,18.26430263077399,Not selected - a higher-priority file was selected,32.37699381161716,Intelligent Priority
+13,F14,5.33,4,7,24.09567348370963,Not selected - a higher-priority file was selected,32.37699381161716,Intelligent Priority
+14,F10,4.66,4,13,25.41392375345055,Not selected - a higher-priority file was selected,32.37699381161716,Intelligent Priority
+15,F02,6.41,4,16,11.551511778434616,Not selected - a higher-priority file was selected,32.37699381161716,Intelligent Priority
+16,F03,4.58,5,3,0.38003425498680854,Protected - importance is 5,32.37699381161716,Intelligent Priority
+17,F08,5.39,5,7,0.9192717979691918,Protected - importance is 5,32.37699381161716,Intelligent Priority
+18,F06,4.24,5,10,22.356122922335192,Protected - importance is 5,32.37699381161716,Intelligent Priority
+1,U025,2.97,2,0,29.524835943548776,Selected for migration,32.46899381161716,Intelligent Priority
+2,U020,4.38,2,1,29.453088628955403,Not selected - a higher-priority file was selected,32.46899381161716,Intelligent Priority
+3,F04,5.88,2,10,24.445636566089565,Not selected - a higher-priority file was selected,32.46899381161716,Intelligent Priority
+4,F12,5.82,2,19,12.700577228186049,Not selected - a higher-priority file was selected,32.46899381161716,Intelligent Priority
+5,U014,2.24,3,0,21.520911772188747,Not selected - a higher-priority file was selected,32.46899381161716,Intelligent Priority
+6,U018,5.11,3,0,22.821494028291138,Not selected - a higher-priority file was selected,32.46899381161716,Intelligent Priority
+7,U021,4.43,3,0,25.386046689904514,Not selected - a higher-priority file was selected,32.46899381161716,Intelligent Priority
+8,U004,2.97,3,1,32.0966109497569,Not selected - a higher-priority file was selected,32.46899381161716,Intelligent Priority
+9,U007,6.06,4,0,16.546936953295777,Not selected - a higher-priority file was selected,32.46899381161716,Intelligent Priority
+10,F01,4.54,4,2,30.38576303679705,Not selected - a higher-priority file was selected,32.46899381161716,Intelligent Priority
+11,F05,3.22,4,6,18.26430263077399,Not selected - a higher-priority file was selected,32.46899381161716,Intelligent Priority
+12,F14,5.33,4,7,24.09567348370963,Not selected - a higher-priority file was selected,32.46899381161716,Intelligent Priority
+13,F10,4.66,4,13,25.41392375345055,Not selected - a higher-priority file was selected,32.46899381161716,Intelligent Priority
+14,F02,6.41,4,16,11.551511778434616,Not selected - a higher-priority file was selected,32.46899381161716,Intelligent Priority
+15,F03,4.58,5,3,0.38003425498680854,Protected - importance is 5,32.46899381161716,Intelligent Priority
+16,F08,5.39,5,7,0.9192717979691918,Protected - importance is 5,32.46899381161716,Intelligent Priority
+17,F06,4.24,5,10,22.356122922335192,Protected - importance is 5,32.46899381161716,Intelligent Priority
+1,U020,4.38,2,1,29.453088628955403,Selected for migration,32.54324381161716,Intelligent Priority
+2,F04,5.88,2,10,24.445636566089565,Not selected - a higher-priority file was selected,32.54324381161716,Intelligent Priority
+3,F12,5.82,2,19,12.700577228186049,Not selected - a higher-priority file was selected,32.54324381161716,Intelligent Priority
+4,U014,2.24,3,0,21.520911772188747,Not selected - a higher-priority file was selected,32.54324381161716,Intelligent Priority
+5,U018,5.11,3,0,22.821494028291138,Not selected - a higher-priority file was selected,32.54324381161716,Intelligent Priority
+6,U021,4.43,3,0,25.386046689904514,Not selected - a higher-priority file was selected,32.54324381161716,Intelligent Priority
+7,U004,2.97,3,1,32.0966109497569,Not selected - a higher-priority file was selected,32.54324381161716,Intelligent Priority
+8,U007,6.06,4,0,16.546936953295777,Not selected - a higher-priority file was selected,32.54324381161716,Intelligent Priority
+9,F01,4.54,4,2,30.38576303679705,Not selected - a higher-priority file was selected,32.54324381161716,Intelligent Priority
+10,F05,3.22,4,6,18.26430263077399,Not selected - a higher-priority file was selected,32.54324381161716,Intelligent Priority
+11,F14,5.33,4,7,24.09567348370963,Not selected - a higher-priority file was selected,32.54324381161716,Intelligent Priority
+12,F10,4.66,4,13,25.41392375345055,Not selected - a higher-priority file was selected,32.54324381161716,Intelligent Priority
+13,F02,6.41,4,16,11.551511778434616,Not selected - a higher-priority file was selected,32.54324381161716,Intelligent Priority
+14,F03,4.58,5,3,0.38003425498680854,Protected - importance is 5,32.54324381161716,Intelligent Priority
+15,F08,5.39,5,7,0.9192717979691918,Protected - importance is 5,32.54324381161716,Intelligent Priority
+16,F06,4.24,5,10,22.356122922335192,Protected - importance is 5,32.54324381161716,Intelligent Priority
+1,F04,5.88,2,10,24.445636566089565,Selected for migration,32.65274381161716,Intelligent Priority
+2,F12,5.82,2,19,12.700577228186049,Not selected - a higher-priority file was selected,32.65274381161716,Intelligent Priority
+3,U014,2.24,3,0,21.520911772188747,Not selected - a higher-priority file was selected,32.65274381161716,Intelligent Priority
+4,U018,5.11,3,0,22.821494028291138,Not selected - a higher-priority file was selected,32.65274381161716,Intelligent Priority
+5,U021,4.43,3,0,25.386046689904514,Not selected - a higher-priority file was selected,32.65274381161716,Intelligent Priority
+6,U004,2.97,3,1,32.0966109497569,Not selected - a higher-priority file was selected,32.65274381161716,Intelligent Priority
+7,U007,6.06,4,0,16.546936953295777,Not selected - a higher-priority file was selected,32.65274381161716,Intelligent Priority
+8,F01,4.54,4,2,30.38576303679705,Not selected - a higher-priority file was selected,32.65274381161716,Intelligent Priority
+9,F05,3.22,4,6,18.26430263077399,Not selected - a higher-priority file was selected,32.65274381161716,Intelligent Priority
+10,F14,5.33,4,7,24.09567348370963,Not selected - a higher-priority file was selected,32.65274381161716,Intelligent Priority
+11,F10,4.66,4,13,25.41392375345055,Not selected - a higher-priority file was selected,32.65274381161716,Intelligent Priority
+12,F02,6.41,4,16,11.551511778434616,Not selected - a higher-priority file was selected,32.65274381161716,Intelligent Priority
+13,F03,4.58,5,3,0.38003425498680854,Protected - importance is 5,32.65274381161716,Intelligent Priority
+14,F08,5.39,5,7,0.9192717979691918,Protected - importance is 5,32.65274381161716,Intelligent Priority
+15,F06,4.24,5,10,22.356122922335192,Protected - importance is 5,32.65274381161716,Intelligent Priority
+1,F07,3.68,1,12,36.60106721795331,Selected for migration,37.981892648775435,Intelligent Priority
+2,F12,5.82,2,19,12.700577228186049,Not selected - a higher-priority file was selected,37.981892648775435,Intelligent Priority
+3,U014,2.24,3,0,21.520911772188747,Not selected - a higher-priority file was selected,37.981892648775435,Intelligent Priority
+4,U018,5.11,3,0,22.821494028291138,Not selected - a higher-priority file was selected,37.981892648775435,Intelligent Priority
+5,U021,4.43,3,0,25.386046689904514,Not selected - a higher-priority file was selected,37.981892648775435,Intelligent Priority
+6,U027,4.88,3,0,32.04451790701722,Not selected - a higher-priority file was selected,37.981892648775435,Intelligent Priority
+7,U004,2.97,3,1,32.0966109497569,Not selected - a higher-priority file was selected,37.981892648775435,Intelligent Priority
+8,U007,6.06,4,0,16.546936953295777,Not selected - a higher-priority file was selected,37.981892648775435,Intelligent Priority
+9,F01,4.54,4,2,30.38576303679705,Not selected - a higher-priority file was selected,37.981892648775435,Intelligent Priority
+10,F05,3.22,4,6,18.26430263077399,Not selected - a higher-priority file was selected,37.981892648775435,Intelligent Priority
+11,F14,5.33,4,7,24.09567348370963,Not selected - a higher-priority file was selected,37.981892648775435,Intelligent Priority
+12,F10,4.66,4,14,33.731807164618125,Not selected - a higher-priority file was selected,37.981892648775435,Intelligent Priority
+13,F02,6.41,4,16,11.551511778434616,Not selected - a higher-priority file was selected,37.981892648775435,Intelligent Priority
+14,U029,2.79,5,0,33.54714497508564,Protected - importance is 5,37.981892648775435,Intelligent Priority
+15,U030,7.95,5,0,33.74894669360083,Protected - importance is 5,37.981892648775435,Intelligent Priority
+16,F03,4.58,5,3,0.38003425498680854,Protected - importance is 5,37.981892648775435,Intelligent Priority
+17,F08,5.39,5,7,0.9192717979691918,Protected - importance is 5,37.981892648775435,Intelligent Priority
+18,F06,4.24,5,10,22.356122922335192,Protected - importance is 5,37.981892648775435,Intelligent Priority
+1,F12,5.82,2,19,12.700577228186049,Selected for migration,38.073892648775434,Intelligent Priority
+2,U014,2.24,3,0,21.520911772188747,Not selected - a higher-priority file was selected,38.073892648775434,Intelligent Priority
+3,U018,5.11,3,0,22.821494028291138,Not selected - a higher-priority file was selected,38.073892648775434,Intelligent Priority
+4,U021,4.43,3,0,25.386046689904514,Not selected - a higher-priority file was selected,38.073892648775434,Intelligent Priority
+5,U027,4.88,3,0,32.04451790701722,Not selected - a higher-priority file was selected,38.073892648775434,Intelligent Priority
+6,U004,2.97,3,1,32.0966109497569,Not selected - a higher-priority file was selected,38.073892648775434,Intelligent Priority
+7,U007,6.06,4,0,16.546936953295777,Not selected - a higher-priority file was selected,38.073892648775434,Intelligent Priority
+8,F01,4.54,4,2,30.38576303679705,Not selected - a higher-priority file was selected,38.073892648775434,Intelligent Priority
+9,F05,3.22,4,6,18.26430263077399,Not selected - a higher-priority file was selected,38.073892648775434,Intelligent Priority
+10,F14,5.33,4,7,24.09567348370963,Not selected - a higher-priority file was selected,38.073892648775434,Intelligent Priority
+11,F10,4.66,4,14,33.731807164618125,Not selected - a higher-priority file was selected,38.073892648775434,Intelligent Priority
+12,F02,6.41,4,16,11.551511778434616,Not selected - a higher-priority file was selected,38.073892648775434,Intelligent Priority
+13,U029,2.79,5,0,33.54714497508564,Protected - importance is 5,38.073892648775434,Intelligent Priority
+14,U030,7.95,5,0,33.74894669360083,Protected - importance is 5,38.073892648775434,Intelligent Priority
+15,F03,4.58,5,3,0.38003425498680854,Protected - importance is 5,38.073892648775434,Intelligent Priority
+16,F08,5.39,5,7,0.9192717979691918,Protected - importance is 5,38.073892648775434,Intelligent Priority
+17,F06,4.24,5,10,22.356122922335192,Protected - importance is 5,38.073892648775434,Intelligent Priority
+1,U014,2.24,3,0,21.520911772188747,Selected for migration,38.21939264877543,Intelligent Priority
+2,U018,5.11,3,0,22.821494028291138,Not selected - a higher-priority file was selected,38.21939264877543,Intelligent Priority
+3,U021,4.43,3,0,25.386046689904514,Not selected - a higher-priority file was selected,38.21939264877543,Intelligent Priority
+4,U027,4.88,3,0,32.04451790701722,Not selected - a higher-priority file was selected,38.21939264877543,Intelligent Priority
+5,U004,2.97,3,1,32.0966109497569,Not selected - a higher-priority file was selected,38.21939264877543,Intelligent Priority
+6,U007,6.06,4,0,16.546936953295777,Not selected - a higher-priority file was selected,38.21939264877543,Intelligent Priority
+7,F01,4.54,4,2,30.38576303679705,Not selected - a higher-priority file was selected,38.21939264877543,Intelligent Priority
+8,F05,3.22,4,6,18.26430263077399,Not selected - a higher-priority file was selected,38.21939264877543,Intelligent Priority
+9,F14,5.33,4,7,24.09567348370963,Not selected - a higher-priority file was selected,38.21939264877543,Intelligent Priority
+10,F10,4.66,4,14,33.731807164618125,Not selected - a higher-priority file was selected,38.21939264877543,Intelligent Priority
+11,F02,6.41,4,16,11.551511778434616,Not selected - a higher-priority file was selected,38.21939264877543,Intelligent Priority
+12,U029,2.79,5,0,33.54714497508564,Protected - importance is 5,38.21939264877543,Intelligent Priority
+13,U030,7.95,5,0,33.74894669360083,Protected - importance is 5,38.21939264877543,Intelligent Priority
+14,F03,4.58,5,3,0.38003425498680854,Protected - importance is 5,38.21939264877543,Intelligent Priority
+15,F08,5.39,5,7,0.9192717979691918,Protected - importance is 5,38.21939264877543,Intelligent Priority
+16,F06,4.24,5,10,22.356122922335192,Protected - importance is 5,38.21939264877543,Intelligent Priority
+1,U018,5.11,3,0,22.821494028291138,Selected for migration,38.27539264877543,Intelligent Priority
+2,U021,4.43,3,0,25.386046689904514,Not selected - a higher-priority file was selected,38.27539264877543,Intelligent Priority
+3,U027,4.88,3,0,32.04451790701722,Not selected - a higher-priority file was selected,38.27539264877543,Intelligent Priority
+4,U004,2.97,3,1,32.0966109497569,Not selected - a higher-priority file was selected,38.27539264877543,Intelligent Priority
+5,U007,6.06,4,0,16.546936953295777,Not selected - a higher-priority file was selected,38.27539264877543,Intelligent Priority
+6,F01,4.54,4,2,30.38576303679705,Not selected - a higher-priority file was selected,38.27539264877543,Intelligent Priority
+7,F05,3.22,4,6,18.26430263077399,Not selected - a higher-priority file was selected,38.27539264877543,Intelligent Priority
+8,F14,5.33,4,7,24.09567348370963,Not selected - a higher-priority file was selected,38.27539264877543,Intelligent Priority
+9,F10,4.66,4,14,33.731807164618125,Not selected - a higher-priority file was selected,38.27539264877543,Intelligent Priority
+10,F02,6.41,4,16,11.551511778434616,Not selected - a higher-priority file was selected,38.27539264877543,Intelligent Priority
+11,U029,2.79,5,0,33.54714497508564,Protected - importance is 5,38.27539264877543,Intelligent Priority
+12,U030,7.95,5,0,33.74894669360083,Protected - importance is 5,38.27539264877543,Intelligent Priority
+13,F03,4.58,5,3,0.38003425498680854,Protected - importance is 5,38.27539264877543,Intelligent Priority
+14,F08,5.39,5,7,0.9192717979691918,Protected - importance is 5,38.27539264877543,Intelligent Priority
+15,F06,4.24,5,10,22.356122922335192,Protected - importance is 5,38.27539264877543,Intelligent Priority
+1,U021,4.43,3,0,25.386046689904514,Selected for migration,38.40314264877543,Intelligent Priority
+2,U027,4.88,3,0,32.04451790701722,Not selected - a higher-priority file was selected,38.40314264877543,Intelligent Priority
+3,U004,2.97,3,1,32.0966109497569,Not selected - a higher-priority file was selected,38.40314264877543,Intelligent Priority
+4,U007,6.06,4,0,16.546936953295777,Not selected - a higher-priority file was selected,38.40314264877543,Intelligent Priority
+5,F01,4.54,4,2,30.38576303679705,Not selected - a higher-priority file was selected,38.40314264877543,Intelligent Priority
+6,F05,3.22,4,6,18.26430263077399,Not selected - a higher-priority file was selected,38.40314264877543,Intelligent Priority
+7,F14,5.33,4,7,24.09567348370963,Not selected - a higher-priority file was selected,38.40314264877543,Intelligent Priority
+8,F10,4.66,4,14,33.731807164618125,Not selected - a higher-priority file was selected,38.40314264877543,Intelligent Priority
+9,F02,6.41,4,16,11.551511778434616,Not selected - a higher-priority file was selected,38.40314264877543,Intelligent Priority
+10,U029,2.79,5,0,33.54714497508564,Protected - importance is 5,38.40314264877543,Intelligent Priority
+11,U030,7.95,5,0,33.74894669360083,Protected - importance is 5,38.40314264877543,Intelligent Priority
+12,F03,4.58,5,3,0.38003425498680854,Protected - importance is 5,38.40314264877543,Intelligent Priority
+13,F08,5.39,5,7,0.9192717979691918,Protected - importance is 5,38.40314264877543,Intelligent Priority
+14,F06,4.24,5,10,22.356122922335192,Protected - importance is 5,38.40314264877543,Intelligent Priority
+1,U033,2.84,1,0,35.504307143063755,Selected for migration,43.99871068414556,Intelligent Priority
+2,F07,3.68,1,13,43.31062725952984,Not selected - a higher-priority file was selected,43.99871068414556,Intelligent Priority
+3,U037,2.61,2,0,37.1753315263116,Not selected - a higher-priority file was selected,43.99871068414556,Intelligent Priority
+4,U027,4.88,3,0,32.04451790701722,Not selected - a higher-priority file was selected,43.99871068414556,Intelligent Priority
+5,U004,2.97,3,1,32.0966109497569,Not selected - a higher-priority file was selected,43.99871068414556,Intelligent Priority
+6,U007,6.06,4,0,16.546936953295777,Not selected - a higher-priority file was selected,43.99871068414556,Intelligent Priority
+7,F01,4.54,4,2,30.38576303679705,Not selected - a higher-priority file was selected,43.99871068414556,Intelligent Priority
+8,F05,3.22,4,6,18.26430263077399,Not selected - a higher-priority file was selected,43.99871068414556,Intelligent Priority
+9,F14,5.33,4,7,24.09567348370963,Not selected - a higher-priority file was selected,43.99871068414556,Intelligent Priority
+10,F10,4.66,4,14,33.731807164618125,Not selected - a higher-priority file was selected,43.99871068414556,Intelligent Priority
+11,F02,6.41,4,17,41.89758235337889,Not selected - a higher-priority file was selected,43.99871068414556,Intelligent Priority
+12,U029,2.79,5,0,33.54714497508564,Protected - importance is 5,43.99871068414556,Intelligent Priority
+13,U030,7.95,5,0,33.74894669360083,Protected - importance is 5,43.99871068414556,Intelligent Priority
+14,U032,5.63,5,0,35.062735582688894,Protected - importance is 5,43.99871068414556,Intelligent Priority
+15,U034,2.07,5,0,36.2006227337143,Protected - importance is 5,43.99871068414556,Intelligent Priority
+16,F03,4.58,5,3,0.38003425498680854,Protected - importance is 5,43.99871068414556,Intelligent Priority
+17,F08,5.39,5,7,0.9192717979691918,Protected - importance is 5,43.99871068414556,Intelligent Priority
+18,F06,4.24,5,10,22.356122922335192,Protected - importance is 5,43.99871068414556,Intelligent Priority
+1,F07,3.68,1,13,43.31062725952984,Selected for migration,44.069710684145555,Intelligent Priority
+2,U037,2.61,2,0,37.1753315263116,Not selected - a higher-priority file was selected,44.069710684145555,Intelligent Priority
+3,U027,4.88,3,0,32.04451790701722,Not selected - a higher-priority file was selected,44.069710684145555,Intelligent Priority
+4,U004,2.97,3,1,32.0966109497569,Not selected - a higher-priority file was selected,44.069710684145555,Intelligent Priority
+5,U007,6.06,4,0,16.546936953295777,Not selected - a higher-priority file was selected,44.069710684145555,Intelligent Priority
+6,F01,4.54,4,2,30.38576303679705,Not selected - a higher-priority file was selected,44.069710684145555,Intelligent Priority
+7,F05,3.22,4,6,18.26430263077399,Not selected - a higher-priority file was selected,44.069710684145555,Intelligent Priority
+8,F14,5.33,4,7,24.09567348370963,Not selected - a higher-priority file was selected,44.069710684145555,Intelligent Priority
+9,F10,4.66,4,14,33.731807164618125,Not selected - a higher-priority file was selected,44.069710684145555,Intelligent Priority
+10,F02,6.41,4,17,41.89758235337889,Not selected - a higher-priority file was selected,44.069710684145555,Intelligent Priority
+11,U029,2.79,5,0,33.54714497508564,Protected - importance is 5,44.069710684145555,Intelligent Priority
+12,U030,7.95,5,0,33.74894669360083,Protected - importance is 5,44.069710684145555,Intelligent Priority
+13,U032,5.63,5,0,35.062735582688894,Protected - importance is 5,44.069710684145555,Intelligent Priority
+14,U034,2.07,5,0,36.2006227337143,Protected - importance is 5,44.069710684145555,Intelligent Priority
+15,F03,4.58,5,3,0.38003425498680854,Protected - importance is 5,44.069710684145555,Intelligent Priority
+16,F08,5.39,5,7,0.9192717979691918,Protected - importance is 5,44.069710684145555,Intelligent Priority
+17,F06,4.24,5,10,22.356122922335192,Protected - importance is 5,44.069710684145555,Intelligent Priority
+1,U037,2.61,2,0,37.1753315263116,Selected for migration,44.161710684145554,Intelligent Priority
+2,U027,4.88,3,0,32.04451790701722,Not selected - a higher-priority file was selected,44.161710684145554,Intelligent Priority
+3,U004,2.97,3,1,32.0966109497569,Not selected - a higher-priority file was selected,44.161710684145554,Intelligent Priority
+4,U007,6.06,4,0,16.546936953295777,Not selected - a higher-priority file was selected,44.161710684145554,Intelligent Priority
+5,F01,4.54,4,2,30.38576303679705,Not selected - a higher-priority file was selected,44.161710684145554,Intelligent Priority
+6,F05,3.22,4,6,18.26430263077399,Not selected - a higher-priority file was selected,44.161710684145554,Intelligent Priority
+7,F14,5.33,4,7,24.09567348370963,Not selected - a higher-priority file was selected,44.161710684145554,Intelligent Priority
+8,F10,4.66,4,14,33.731807164618125,Not selected - a higher-priority file was selected,44.161710684145554,Intelligent Priority
+9,F02,6.41,4,17,41.89758235337889,Not selected - a higher-priority file was selected,44.161710684145554,Intelligent Priority
+10,U029,2.79,5,0,33.54714497508564,Protected - importance is 5,44.161710684145554,Intelligent Priority
+11,U030,7.95,5,0,33.74894669360083,Protected - importance is 5,44.161710684145554,Intelligent Priority
+12,U032,5.63,5,0,35.062735582688894,Protected - importance is 5,44.161710684145554,Intelligent Priority
+13,U034,2.07,5,0,36.2006227337143,Protected - importance is 5,44.161710684145554,Intelligent Priority
+14,F03,4.58,5,3,0.38003425498680854,Protected - importance is 5,44.161710684145554,Intelligent Priority
+15,F08,5.39,5,7,0.9192717979691918,Protected - importance is 5,44.161710684145554,Intelligent Priority
+16,F06,4.24,5,10,22.356122922335192,Protected - importance is 5,44.161710684145554,Intelligent Priority
+1,U027,4.88,3,0,32.04451790701722,Selected for migration,44.22696068414555,Intelligent Priority
+2,U004,2.97,3,1,32.0966109497569,Not selected - a higher-priority file was selected,44.22696068414555,Intelligent Priority
+3,U007,6.06,4,0,16.546936953295777,Not selected - a higher-priority file was selected,44.22696068414555,Intelligent Priority
+4,F01,4.54,4,2,30.38576303679705,Not selected - a higher-priority file was selected,44.22696068414555,Intelligent Priority
+5,F05,3.22,4,6,18.26430263077399,Not selected - a higher-priority file was selected,44.22696068414555,Intelligent Priority
+6,F14,5.33,4,7,24.09567348370963,Not selected - a higher-priority file was selected,44.22696068414555,Intelligent Priority
+7,F10,4.66,4,14,33.731807164618125,Not selected - a higher-priority file was selected,44.22696068414555,Intelligent Priority
+8,F02,6.41,4,17,41.89758235337889,Not selected - a higher-priority file was selected,44.22696068414555,Intelligent Priority
+9,U029,2.79,5,0,33.54714497508564,Protected - importance is 5,44.22696068414555,Intelligent Priority
+10,U030,7.95,5,0,33.74894669360083,Protected - importance is 5,44.22696068414555,Intelligent Priority
+11,U032,5.63,5,0,35.062735582688894,Protected - importance is 5,44.22696068414555,Intelligent Priority
+12,U034,2.07,5,0,36.2006227337143,Protected - importance is 5,44.22696068414555,Intelligent Priority
+13,F03,4.58,5,3,0.38003425498680854,Protected - importance is 5,44.22696068414555,Intelligent Priority
+14,F08,5.39,5,7,0.9192717979691918,Protected - importance is 5,44.22696068414555,Intelligent Priority
+15,F06,4.24,5,10,22.356122922335192,Protected - importance is 5,44.22696068414555,Intelligent Priority
+1,U004,2.97,3,1,32.0966109497569,Selected for migration,44.34896068414555,Intelligent Priority
+2,U007,6.06,4,0,16.546936953295777,Not selected - a higher-priority file was selected,44.34896068414555,Intelligent Priority
+3,F01,4.54,4,2,30.38576303679705,Not selected - a higher-priority file was selected,44.34896068414555,Intelligent Priority
+4,F05,3.22,4,6,18.26430263077399,Not selected - a higher-priority file was selected,44.34896068414555,Intelligent Priority
+5,F14,5.33,4,7,24.09567348370963,Not selected - a higher-priority file was selected,44.34896068414555,Intelligent Priority
+6,F10,4.66,4,14,33.731807164618125,Not selected - a higher-priority file was selected,44.34896068414555,Intelligent Priority
+7,F02,6.41,4,17,41.89758235337889,Not selected - a higher-priority file was selected,44.34896068414555,Intelligent Priority
+8,U029,2.79,5,0,33.54714497508564,Protected - importance is 5,44.34896068414555,Intelligent Priority
+9,U030,7.95,5,0,33.74894669360083,Protected - importance is 5,44.34896068414555,Intelligent Priority
+10,U032,5.63,5,0,35.062735582688894,Protected - importance is 5,44.34896068414555,Intelligent Priority
+11,U034,2.07,5,0,36.2006227337143,Protected - importance is 5,44.34896068414555,Intelligent Priority
+12,F03,4.58,5,3,0.38003425498680854,Protected - importance is 5,44.34896068414555,Intelligent Priority
+13,F08,5.39,5,7,0.9192717979691918,Protected - importance is 5,44.34896068414555,Intelligent Priority
+14,F06,4.24,5,10,22.356122922335192,Protected - importance is 5,44.34896068414555,Intelligent Priority
+1,U038,5.86,1,0,38.55363958097716,Selected for migration,49.29936893002046,Intelligent Priority
+2,U039,6.01,1,1,47.010470399202475,Not selected - a higher-priority file was selected,49.29936893002046,Intelligent Priority
+3,F11,5.91,2,3,46.910470399202474,Not selected - a higher-priority file was selected,49.29936893002046,Intelligent Priority
+4,U007,6.06,4,0,16.546936953295777,Not selected - a higher-priority file was selected,49.29936893002046,Intelligent Priority
+5,U040,3.78,4,0,40.70572988886624,Not selected - a higher-priority file was selected,49.29936893002046,Intelligent Priority
+6,F01,4.54,4,2,30.38576303679705,Not selected - a higher-priority file was selected,49.29936893002046,Intelligent Priority
+7,F14,5.33,4,7,24.09567348370963,Not selected - a higher-priority file was selected,49.29936893002046,Intelligent Priority
+8,F05,3.22,4,7,47.67499556288019,Not selected - a higher-priority file was selected,49.29936893002046,Intelligent Priority
+9,F10,4.66,4,14,33.731807164618125,Not selected - a higher-priority file was selected,49.29936893002046,Intelligent Priority
+10,F02,6.41,4,17,41.89758235337889,Not selected - a higher-priority file was selected,49.29936893002046,Intelligent Priority
+11,U029,2.79,5,0,33.54714497508564,Protected - importance is 5,49.29936893002046,Intelligent Priority
+12,U030,7.95,5,0,33.74894669360083,Protected - importance is 5,49.29936893002046,Intelligent Priority
+13,U032,5.63,5,0,35.062735582688894,Protected - importance is 5,49.29936893002046,Intelligent Priority
+14,U034,2.07,5,0,36.2006227337143,Protected - importance is 5,49.29936893002046,Intelligent Priority
+15,F03,4.58,5,3,0.38003425498680854,Protected - importance is 5,49.29936893002046,Intelligent Priority
+16,F08,5.39,5,7,0.9192717979691918,Protected - importance is 5,49.29936893002046,Intelligent Priority
+17,F06,4.24,5,10,22.356122922335192,Protected - importance is 5,49.29936893002046,Intelligent Priority
+1,U039,6.01,1,1,47.010470399202475,Selected for migration,49.44586893002046,Intelligent Priority
+2,F11,5.91,2,3,46.910470399202474,Not selected - a higher-priority file was selected,49.44586893002046,Intelligent Priority
+3,U007,6.06,4,0,16.546936953295777,Not selected - a higher-priority file was selected,49.44586893002046,Intelligent Priority
+4,U040,3.78,4,0,40.70572988886624,Not selected - a higher-priority file was selected,49.44586893002046,Intelligent Priority
+5,F01,4.54,4,2,30.38576303679705,Not selected - a higher-priority file was selected,49.44586893002046,Intelligent Priority
+6,F14,5.33,4,7,24.09567348370963,Not selected - a higher-priority file was selected,49.44586893002046,Intelligent Priority
+7,F05,3.22,4,7,47.67499556288019,Not selected - a higher-priority file was selected,49.44586893002046,Intelligent Priority
+8,F10,4.66,4,14,33.731807164618125,Not selected - a higher-priority file was selected,49.44586893002046,Intelligent Priority
+9,F02,6.41,4,17,41.89758235337889,Not selected - a higher-priority file was selected,49.44586893002046,Intelligent Priority
+10,U029,2.79,5,0,33.54714497508564,Protected - importance is 5,49.44586893002046,Intelligent Priority
+11,U030,7.95,5,0,33.74894669360083,Protected - importance is 5,49.44586893002046,Intelligent Priority
+12,U032,5.63,5,0,35.062735582688894,Protected - importance is 5,49.44586893002046,Intelligent Priority
+13,U034,2.07,5,0,36.2006227337143,Protected - importance is 5,49.44586893002046,Intelligent Priority
+14,F03,4.58,5,3,0.38003425498680854,Protected - importance is 5,49.44586893002046,Intelligent Priority
+15,F08,5.39,5,7,0.9192717979691918,Protected - importance is 5,49.44586893002046,Intelligent Priority
+16,F06,4.24,5,10,22.356122922335192,Protected - importance is 5,49.44586893002046,Intelligent Priority
+1,F11,5.91,2,3,46.910470399202474,Selected for migration,49.59611893002046,Intelligent Priority
+2,U007,6.06,4,0,16.546936953295777,Not selected - a higher-priority file was selected,49.59611893002046,Intelligent Priority
+3,U040,3.78,4,0,40.70572988886624,Not selected - a higher-priority file was selected,49.59611893002046,Intelligent Priority
+4,F01,4.54,4,2,30.38576303679705,Not selected - a higher-priority file was selected,49.59611893002046,Intelligent Priority
+5,F14,5.33,4,7,24.09567348370963,Not selected - a higher-priority file was selected,49.59611893002046,Intelligent Priority
+6,F05,3.22,4,7,47.67499556288019,Not selected - a higher-priority file was selected,49.59611893002046,Intelligent Priority
+7,F10,4.66,4,14,33.731807164618125,Not selected - a higher-priority file was selected,49.59611893002046,Intelligent Priority
+8,F02,6.41,4,17,41.89758235337889,Not selected - a higher-priority file was selected,49.59611893002046,Intelligent Priority
+9,U029,2.79,5,0,33.54714497508564,Protected - importance is 5,49.59611893002046,Intelligent Priority
+10,U030,7.95,5,0,33.74894669360083,Protected - importance is 5,49.59611893002046,Intelligent Priority
+11,U032,5.63,5,0,35.062735582688894,Protected - importance is 5,49.59611893002046,Intelligent Priority
+12,U034,2.07,5,0,36.2006227337143,Protected - importance is 5,49.59611893002046,Intelligent Priority
+13,F03,4.58,5,3,0.38003425498680854,Protected - importance is 5,49.59611893002046,Intelligent Priority
+14,F08,5.39,5,7,0.9192717979691918,Protected - importance is 5,49.59611893002046,Intelligent Priority
+15,F06,4.24,5,10,22.356122922335192,Protected - importance is 5,49.59611893002046,Intelligent Priority
+1,U007,6.06,4,0,16.546936953295777,Selected for migration,49.74386893002046,Intelligent Priority
+2,U040,3.78,4,0,40.70572988886624,Not selected - a higher-priority file was selected,49.74386893002046,Intelligent Priority
+3,F01,4.54,4,2,30.38576303679705,Not selected - a higher-priority file was selected,49.74386893002046,Intelligent Priority
+4,F14,5.33,4,7,24.09567348370963,Not selected - a higher-priority file was selected,49.74386893002046,Intelligent Priority
+5,F05,3.22,4,7,47.67499556288019,Not selected - a higher-priority file was selected,49.74386893002046,Intelligent Priority
+6,F10,4.66,4,14,33.731807164618125,Not selected - a higher-priority file was selected,49.74386893002046,Intelligent Priority
+7,F02,6.41,4,17,41.89758235337889,Not selected - a higher-priority file was selected,49.74386893002046,Intelligent Priority
+8,U029,2.79,5,0,33.54714497508564,Protected - importance is 5,49.74386893002046,Intelligent Priority
+9,U030,7.95,5,0,33.74894669360083,Protected - importance is 5,49.74386893002046,Intelligent Priority
+10,U032,5.63,5,0,35.062735582688894,Protected - importance is 5,49.74386893002046,Intelligent Priority
+11,U034,2.07,5,0,36.2006227337143,Protected - importance is 5,49.74386893002046,Intelligent Priority
+12,F03,4.58,5,3,0.38003425498680854,Protected - importance is 5,49.74386893002046,Intelligent Priority
+13,F08,5.39,5,7,0.9192717979691918,Protected - importance is 5,49.74386893002046,Intelligent Priority
+14,F06,4.24,5,10,22.356122922335192,Protected - importance is 5,49.74386893002046,Intelligent Priority
