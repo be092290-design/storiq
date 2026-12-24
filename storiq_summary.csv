@@ -1,0 +1,4 @@
+Experiment,Average Waiting Time,Average Service Time,Average Retrieval Time,System Utilization (%),Accepted Uploads,Rejected Uploads,Primary Used (GB),Secondary Used (GB),Primary Usage (%),Secondary Usage (%),Number of Migrations,Important Files in System,Important Files Migrated,Total Migration Time,Number of Restores,Total Restore Time,Maximum Queue Length,Simulation Duration
+No Migration,1.3892800502936853,0.6456979144347371,0.0,80.87646151458164,7,14,99.73999999999997,0.0,99.73999999999997,0.0,0,3,0,0.0,0,0.0,6,37.52365201210131
+FIFO / Oldest First,2.187498082426535,0.7419425952858008,0.23783333333333334,85.73121489025546,21,0,67.89,95.36,67.89,19.072,24,7,3,2.74025,3,0.35625,9,40.67515201210131
+Intelligent Priority,2.100441551420997,0.7614585527326091,0.22825,87.32077403998815,21,0,73.18000000000002,90.07,73.18000000000002,18.014,27,7,0,2.9332499999999992,6,0.6815,8,40.98515201210131
